@@ -1,0 +1,9 @@
+KOBI's Reifen- und Felgenrechner V1.1 - Windows
+
+Starten: Doppelklick auf KOBI-Reifenrechner.exe
+Keine Installation noetig. Voraussetzung: Windows 10/11 mit Microsoft Edge WebView2
+(bei Windows 11 und aktuellem Windows 10 bereits vorhanden, sonst kostenlos bei Microsoft).
+
+Beim ersten Start kann Windows SmartScreen warnen ("Unbekannter Herausgeber"),
+weil das Programm nicht kostenpflichtig signiert ist:
+"Weitere Informationen" > "Trotzdem ausfuehren".

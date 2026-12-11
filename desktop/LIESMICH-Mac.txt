@@ -1,0 +1,11 @@
+KOBI's Reifen- und Felgenrechner V1.1 - macOS (Intel und Apple Silicon)
+
+1. ZIP entpacken und "KOBI Reifenrechner.app" in den Ordner "Programme" ziehen.
+2. Erster Start: Das Programm ist nicht bei Apple registriert (kein kostenpflichtiges
+   Entwicklerzertifikat), deshalb blockiert macOS es zunaechst.
+   - macOS 15 und neuer: App einmal oeffnen, Meldung schliessen, dann
+     Systemeinstellungen > Datenschutz & Sicherheit > "Dennoch oeffnen".
+   - macOS 14 und aelter: Rechtsklick auf die App > "Oeffnen" > "Oeffnen".
+   Falls "beschaedigt" gemeldet wird, im Terminal einmal ausfuehren:
+     xattr -dr com.apple.quarantine "/Applications/KOBI Reifenrechner.app"
+Danach startet die App normal per Doppelklick.

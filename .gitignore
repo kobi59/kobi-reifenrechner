@@ -1,0 +1,8 @@
+desktop/resources/index.html
+desktop/bin/
+desktop/dist/
+desktop/node_modules/
+desktop/.tmp/
+node_modules/
+*.zip
+.DS_Store
