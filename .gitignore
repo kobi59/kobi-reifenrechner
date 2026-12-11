@@ -1,8 +1,3 @@
-desktop/resources/index.html
-desktop/bin/
-desktop/dist/
-desktop/node_modules/
-desktop/.tmp/
-node_modules/
-*.zip
+src-tauri/target/
+src-tauri/gen/
 .DS_Store
